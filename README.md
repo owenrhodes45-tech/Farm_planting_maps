@@ -1,0 +1,1 @@
+Build 7.5.7: compact shared map header; calibration controls beneath map; separate labels for disconnected plantings of same variety and date. Original Tavasci map and saved data format preserved. Export backup before updating.
